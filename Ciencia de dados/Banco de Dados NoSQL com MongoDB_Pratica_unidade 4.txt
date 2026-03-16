@@ -1,0 +1,4 @@
+db.cliente.insert ({"CPF":"258.292.744-93","nome":"Ana Luisa","email":"analui33@gmail.com"});
+db.cliente.insert ({"CPF":"128.689.687-83","nome":"Andre Luiz","email":"a.luiz@hotmail.com"});
+db.cliente.insert ({"CPF":"763.257.157-48","nome":"Carla Morais","email":"carmorais@oi.com"});
+db.cliente.insert ({"CPF":"328.550.937-67","nome":"Zelma de Oliveira","email":"zelma4@gmail.com"});

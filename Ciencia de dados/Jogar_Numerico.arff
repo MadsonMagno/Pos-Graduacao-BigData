@@ -1,0 +1,23 @@
+@relation jogar
+
+@attribute Clima {Sol, Nublado, Chuva}
+@attribute Temperatura NUMERIC
+@attribute Umidade {Elevada, Normal}
+@attribute Vento {Forte, Fraco}
+@attribute Jogo {Sim, Nao}
+
+@data
+Sol,35,Elevada,Fraco,Nao
+Sol,30,Elevada,Forte,Nao
+Nublado,33,Elevada,Fraco,Sim
+Chuva,20,Elevada,Fraco,Sim
+Chuva,18,Normal,Fraco,Sim
+Chuva,15,Normal,Forte,Nao
+Nublado,14,Normal,Fraco,Sim
+Sol,22,Elevada,Fraco,Nao
+Sol,19,Normal,Fraco,Sim
+Chuva,25,Normal,Forte,Sim
+Sol,25,Normal,Forte,Sim
+Nublado,22,Elevada,Forte,Sim
+Nublado,31,Normal,Fraco,Sim
+Chuva,21,Elevada,Forte,Nao

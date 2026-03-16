@@ -1,0 +1,21 @@
+# Binários e arquivos pesados
+*.pdf
+*.zip
+*.rar
+*.pptx
+*.jpeg
+*.jpg
+*.png
+*.Virtual box
+*.log
+
+# Python/Notebooks
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
+.coverage
+
+# IDEs
+.vscode/
+.idea/
